@@ -1,0 +1,180 @@
+{
+  "val": {
+    "accuracy": 0.9924254720554022,
+    "macro_precision": 0.8706268276253532,
+    "macro_recall": 0.8462512475117424,
+    "macro_f1": 0.8487549511447158,
+    "macro_f1_supported": 0.9259144921578717,
+    "attack_recall": 0.9889140402809217,
+    "false_alarm_rate": 0.0028124299049295167,
+    "per_class": {
+      "BENIGN": {
+        "precision": 0.9934337183718371,
+        "recall": 0.9971875700950705,
+        "f1": 0.9953071047850309,
+        "support": 57957
+      },
+      "Bot": {
+        "precision": 0.869281045751634,
+        "recall": 0.36239782016348776,
+        "f1": 0.5115384615384615,
+        "support": 367
+      },
+      "DDoS": {
+        "precision": 0.9987996398919676,
+        "recall": 0.99979973966156,
+        "f1": 0.9992994395516414,
+        "support": 9987
+      },
+      "DoS GoldenEye": {
+        "precision": 0.9917638984214139,
+        "recall": 1.0,
+        "f1": 0.9958649207443143,
+        "support": 1445
+      },
+      "DoS Hulk": {
+        "precision": 0.9910745742806811,
+        "recall": 0.9872484791764156,
+        "f1": 0.989157826876868,
+        "support": 8548
+      },
+      "DoS Slowhttptest": {
+        "precision": 0.9947478991596639,
+        "recall": 0.9422885572139303,
+        "f1": 0.9678078691875319,
+        "support": 1005
+      },
+      "DoS slowloris": {
+        "precision": 0.954045954045954,
+        "recall": 1.0,
+        "f1": 0.976482617586912,
+        "support": 955
+      },
+      "FTP-Patator": {
+        "precision": 0.9935794542536116,
+        "recall": 1.0,
+        "f1": 0.9967793880837359,
+        "support": 1238
+      },
+      "PortScan": {
+        "precision": 0.9981860324498639,
+        "recall": 1.0,
+        "f1": 0.9990921928585839,
+        "support": 9905
+      },
+      "SSH-Patator": {
+        "precision": 0.9728506787330317,
+        "recall": 0.9953703703703703,
+        "f1": 0.9839816933638444,
+        "support": 648
+      },
+      "Web Attack - Brute Force": {
+        "precision": 0.6897590361445783,
+        "recall": 0.870722433460076,
+        "f1": 0.7697478991596639,
+        "support": 263
+      },
+      "Web Attack - XSS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 97
+      }
+    }
+  },
+  "test": {
+    "accuracy": 0.9834774587801223,
+    "macro_precision": 0.6713058105401758,
+    "macro_recall": 0.6851064300855002,
+    "macro_f1": 0.6765661681240932,
+    "macro_f1_supported": 0.7893271961447753,
+    "attack_recall": 0.9703918923593096,
+    "false_alarm_rate": 0.0027153703799789,
+    "per_class": {
+      "BENIGN": {
+        "precision": 0.9853720222837418,
+        "recall": 0.9972846296200211,
+        "f1": 0.9912925380575397,
+        "support": 57819
+      },
+      "Bot": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 392
+      },
+      "DDoS": {
+        "precision": 0.9991963029937714,
+        "recall": 0.9969927826784283,
+        "f1": 0.9980933266432513,
+        "support": 9976
+      },
+      "DoS GoldenEye": {
+        "precision": 0.9765861027190332,
+        "recall": 0.994232987312572,
+        "f1": 0.9853305391503143,
+        "support": 2601
+      },
+      "DoS Hulk": {
+        "precision": 0.9807407407407407,
+        "recall": 0.9470672389127325,
+        "f1": 0.9636098981077147,
+        "support": 6990
+      },
+      "DoS Slowhttptest": {
+        "precision": 0.8954849498327759,
+        "recall": 0.9825688073394495,
+        "f1": 0.937007874015748,
+        "support": 1090
+      },
+      "DoS slowloris": {
+        "precision": 0.9747081712062257,
+        "recall": 0.8797190517998245,
+        "f1": 0.9247808029533918,
+        "support": 1139
+      },
+      "FTP-Patator": {
+        "precision": 0.9887250650477016,
+        "recall": 0.993897122929381,
+        "f1": 0.991304347826087,
+        "support": 1147
+      },
+      "Infiltration": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 18
+      },
+      "PortScan": {
+        "precision": 0.993441881501583,
+        "recall": 0.9880791722896987,
+        "f1": 0.9907532701849346,
+        "support": 4446
+      },
+      "SSH-Patator": {
+        "precision": 0.9635499207606973,
+        "recall": 0.9382716049382716,
+        "f1": 0.9507427677873339,
+        "support": 648
+      },
+      "Web Attack - Brute Force": {
+        "precision": 0.6404761904761904,
+        "recall": 0.8733766233766234,
+        "f1": 0.739010989010989,
+        "support": 308
+      },
+      "Web Attack - Sql Injection": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 5
+      },
+      "Web Attack - XSS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 151
+      }
+    }
+  }
+}

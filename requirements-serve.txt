@@ -1,0 +1,10 @@
+# Only what the API needs. Versions must match requirements.txt (checked by a test).
+# xgboost-cpu is the same library without the GPU files.
+numpy==2.5.5
+pandas==3.1.2
+PyYAML==6.0.5
+python-dotenv==1.2.4
+scikit-learn==1.10.0
+xgboost-cpu==3.4.1
+fastapi==0.168.1
+uvicorn==0.57.0

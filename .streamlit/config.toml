@@ -1,0 +1,17 @@
+[browser]
+gatherUsageStats = false
+
+[client]
+# Error details go to the terminal, not to the browser.
+showErrorDetails = "none"
+
+[theme.light]
+primaryColor = "#1b64be"
+chartCategoricalColors = ["#257de0", "#f47230"]
+# One hue, from close to the background (near zero) to strong. Must be exactly 10 colours.
+chartSequentialColors = ["#f2f7fe", "#cce3fd", "#b6d5f8", "#9dc8f7", "#84b9f3", "#6aabf1", "#338ced", "#2370cd", "#1757ac", "#0e3d7e"]
+
+[theme.dark]
+primaryColor = "#257de0"
+chartCategoricalColors = ["#338ced", "#e76624"]
+chartSequentialColors = ["#1c2530", "#0e3d7e", "#0f4a96", "#1757ac", "#1b64be", "#2370cd", "#338ced", "#6aabf1", "#9dc8f7", "#cce3fd"]

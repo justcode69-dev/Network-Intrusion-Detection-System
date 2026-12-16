@@ -1,0 +1,17 @@
+# secrets
+.env
+# data and generated artefacts
+data/
+models/
+mlruns/
+mlflow.db
+# python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# editors / OS
+.vscode/
+.idea/
+.DS_Store

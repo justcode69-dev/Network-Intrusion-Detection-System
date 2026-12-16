@@ -1,0 +1,7 @@
+# Send only what the Dockerfile copies. Data, models and .env stay out of the build.
+*
+!configs
+!src
+!requirements-serve.txt
+**/__pycache__
+**/*.egg-info

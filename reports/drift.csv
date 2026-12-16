@@ -1,0 +1,9 @@
+traffic,reference rows,current rows,"drifted features, %",largest KS,most changed feature,drift
+all traffic,271737,86730,0.0,0.06,Flow Bytes/s,no
+port 80,84535,28128,0.0,0.11,Flow Bytes/s,no
+port 53,72838,26013,0.0,0.06,min_seg_size_forward,no
+port 443,38150,13487,0.0,0.08,Init_Win_bytes_forward,no
+port 21,3904,1280,0.0,0.1,Bwd IAT Min,no
+port 22,2597,912,0.0,0.15,Flow Bytes/s,no
+port 8080,748,445,66.2,0.87,Flow Bytes/s,YES
+port 123,2323,372,49.2,0.31,Flow Duration,YES

@@ -1,0 +1,15 @@
+true \ predicted,BENIGN,Bot,DDoS,DoS GoldenEye,DoS Hulk,DoS Slowhttptest,DoS slowloris,FTP-Patator,Infiltration,PortScan,SSH-Patator,Web Attack - Brute Force,Web Attack - Sql Injection,Web Attack - XSS
+BENIGN,57806,4,0,0,8,0,0,0,0,0,0,0,1,0
+Bot,392,0,0,0,0,0,0,0,0,0,0,0,0,0
+DDoS,13,0,9957,0,6,0,0,0,0,0,0,0,0,0
+DoS GoldenEye,17,0,0,2579,0,5,0,0,0,0,0,0,0,0
+DoS Hulk,22,0,0,41,6904,7,0,0,0,9,0,5,0,2
+DoS Slowhttptest,10,0,0,0,0,1069,9,0,0,0,0,1,0,1
+DoS slowloris,10,0,0,1,0,22,1100,0,0,0,0,5,1,0
+FTP-Patator,6,0,0,0,0,0,0,1140,0,0,0,0,0,1
+Infiltration,6,0,0,0,0,0,0,0,12,0,0,0,0,0
+PortScan,22,0,0,0,7,0,0,0,0,4416,0,1,0,0
+SSH-Patator,14,0,0,0,0,0,0,0,0,0,634,0,0,0
+Web Attack - Brute Force,1,0,0,0,0,0,0,0,0,0,0,209,0,98
+Web Attack - Sql Injection,1,0,0,1,0,0,0,0,0,0,0,0,3,0
+Web Attack - XSS,6,0,0,1,1,0,0,0,0,0,0,92,0,51

@@ -1,0 +1,66 @@
+seed: 42
+
+dataset:
+  # GeneratedLabelledFlows: CIC-IDS2017 flows WITH timestamps and IPs, which the
+  # leakage-safe split needs. The smaller MachineLearningCSV.zip has neither.
+  # Mirror of the official UNB release, pinned to one commit and checked by SHA-256.
+  url: https://huggingface.co/datasets/bencorn/CICIDS2017/resolve/811c007f08d693a8a8b4226c197c138391806ce6/csvs/GeneratedLabelledFlows.zip
+  filename: GeneratedLabelledFlows.zip
+  sha256: 7bdbef286f8893f31c6db12105fa097fa5c2dcc6733179037a08129d150ea27a
+
+subset:
+  # Maximum rows per class. Smaller classes are kept whole.
+  default_cap: 50000
+  caps:
+    BENIGN: 300000
+  chunk_rows: 100000
+
+clean:
+  # All 11 Heartbleed rows belong to one connection, so the class cannot be in both
+  # train and test without leakage.
+  exclude_labels: [Heartbleed]
+
+split:
+  # Share of rows per split, in time order within each class. The rest is test.
+  train: 0.6
+  val: 0.2
+
+baselines:
+  logistic_regression:
+    max_iter: 1000
+  random_forest:
+    n_estimators: 200
+
+xgboost:
+  params:
+    n_estimators: 300
+    max_depth: 6
+    learning_rate: 0.1
+    tree_method: hist
+  # SMOTE raises every class below this many training rows to this many.
+  smote_min_rows: 5000
+
+mlp:
+  hidden: [256, 128]
+  dropout: 0.2
+  epochs: 30
+  batch_size: 1024
+  learning_rate: 0.001
+  weight_decay: 0.0001
+
+explain:
+  rows_per_class: 500
+
+serving:
+  # Best model on validation macro-F1 (reports/results.md).
+  model: xgboost_balanced
+
+drift:
+  # With 200 rows, chance alone gives a KS statistic of about 0.1, so 0.2 is a real change.
+  min_rows: 200
+  ks_threshold: 0.2
+  feature_share: 0.2
+
+dashboard:
+  # Flows per class in examples/sample_flows.csv. All of them come from the test set.
+  sample_rows_per_class: 20
