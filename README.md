@@ -1,5 +1,7 @@
 # Network Intrusion Detection System (NIDS)
 
+[![CI](https://github.com/justcode69-dev/Network-Intrusion-Detection-System/actions/workflows/ci.yml/badge.svg)](https://github.com/justcode69-dev/Network-Intrusion-Detection-System/actions/workflows/ci.yml)
+
 Classifies network flows as benign or as a specific attack (DDoS, port scan, brute force, ...)
 using the CIC-IDS2017 dataset. Includes a leakage-safe data pipeline, four model families compared
 with MLflow, SHAP error analysis, a prediction API, a drift check and a dashboard.
